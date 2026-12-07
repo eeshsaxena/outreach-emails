@@ -95,6 +95,11 @@ They read from `industry/` and write generated output into `industry/batches/`, 
 | `industry/hr_contacts.csv` | ~1,300 | `Company, Name, Title, Email, LinkedIn, Action` |
 | `industry/extra_contacts.csv` | ~12,900 | same schema as `hr_contacts.csv` (externally imported) |
 | `industry/career_pages.csv` | ~1,000 | `Company, URL, Location, EntryLevel, Notes` |
+| `industry/yc_bengaluru.csv` | ~190 | `Company, Name, Title, Email, Status, Outreach Status` : YC startups in Bengaluru (all batches) |
+| `industry/yc_hyderabad.csv` | ~20 | same : YC startups in Hyderabad (all batches) |
+| `industry/yc_2024_2027_emails.csv` | ~3,000 | same : every other YC company, Winter 2024 to Summer 2027 |
+
+The three `yc_*` sheets hold emails the companies list publicly on their own website or YC page (`Status` says which; `Unverified - different domain` means the address is on another domain than the website, so check it first). Inactive and acquired companies are left out, as is any email already elsewhere in `industry/`.
 
 **Categories:** Fintech, PropTech, HealthTech, EdTech, AI/ML, SaaS, Web Dev, App Dev, FoodTech, Logistics, Payments, Cybersecurity, Digital Marketing, IoT, Embedded, ERP, SAP.
 
