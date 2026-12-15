@@ -94,6 +94,7 @@ They read from `industry/` and write generated output into `industry/batches/`, 
 | `industry/emails.csv` | ~400 companies | `#, Company, Website, Category, General Contact Email, Email Type, HR Person Name, HR Person Title, HR Person Direct Email, LinkedIn Profile, Priority, Notes` |
 | `industry/hr_contacts.csv` | ~1,300 | `Company, Name, Title, Email, LinkedIn, Action` |
 | `industry/extra_contacts.csv` | ~12,900 | same schema as `hr_contacts.csv` (externally imported) |
+| `industry/recruiter_contacts_2026_12.csv` | 3,260 | `Company, Email, Person, Title, City, LinkedIn, Status` (recruiters and startup founders, added December 2026) |
 | `industry/career_pages.csv` | ~1,000 | `Company, URL, Location, EntryLevel, Notes` |
 
 **Categories:** Fintech, PropTech, HealthTech, EdTech, AI/ML, SaaS, Web Dev, App Dev, FoodTech, Logistics, Payments, Cybersecurity, Digital Marketing, IoT, Embedded, ERP, SAP.
